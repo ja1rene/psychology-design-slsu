@@ -1,0 +1,85 @@
+/* Breakpoints: 1280 laptop, 1200 collapse navigation, 1040 stack layouts, 600 mobile, 380 small phones.
+   When you add a component, check it at 1440, 1280, 768, 390 and 360 px wide. */
+
+@media (max-width: 1360px) {
+  :root { --gutter: 2rem; }
+  .brand-text, .program-name { font-size: 1.15rem; }
+  .brand-seal, .program-logo { width: 58px; height: 58px; }
+  .nav-link { padding-inline: 0.55rem; }
+  .nav-link::after { left: 0.55rem; right: 0.55rem; }
+  .nav-cta { margin-left: 0.4rem; }
+}
+
+/* Navigation becomes a menu */
+@media (max-width: 1200px) {
+  :root { --header-height: 80px; }
+  .brand-seal, .program-logo { width: 52px; height: 52px; }
+  .nav-toggle { display: block; }
+  .primary-nav {
+    position: absolute; inset: var(--header-height) 0 auto 0; margin: 0; display: none;
+    max-height: calc(100svh - var(--header-height)); overflow-y: auto;
+    background: var(--color-white); padding: var(--space-1) var(--gutter) var(--space-4);
+    border-top: 1px solid var(--color-line-light); box-shadow: 0 20px 30px rgba(7, 27, 56, 0.14);
+  }
+  .primary-nav.is-open { display: block; }
+  .nav-list { flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-link { padding: 1rem 0.25rem; min-height: 48px; border-bottom: 1px solid var(--color-line-light); }
+  .nav-link::after { display: none; }
+  .nav-link.is-active { box-shadow: inset 3px 0 0 var(--color-gold); padding-left: 1rem; }
+  .nav-cta { margin: var(--space-3) 0 0; }
+  .nav-cta .btn { width: 100%; }
+}
+
+/* Tablet: stack layouts */
+@media (max-width: 1040px) {
+  .hero-grid, .about-head, .curriculum-grid, .careers-body, .cta-inner, .footer-grid { grid-template-columns: 1fr; gap: var(--space-5); }
+  .hero { min-height: 0; }
+  .hero-grid { padding-block: var(--space-5); }
+  .hero-visual { justify-self: center; max-width: 480px; }
+  .hero-lead { max-width: 36rem; }
+  .curriculum-intro { position: static; }
+  .career-tabs { order: -1; }              /* choose first, read below */
+  .career-panel { min-height: 14rem; padding: var(--space-4); }
+  .section { padding-block: var(--space-7); }
+  .about-head h2 { max-width: 20ch; }
+  .about-head { align-items: start; }
+  .about-photo img { aspect-ratio: 4 / 3; }
+  .focus-list { grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-5); }
+  .motto-plate { margin-top: var(--space-5); padding: var(--space-3); }
+  .cta-logo { justify-self: start; width: 160px; order: -1; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  :root { --gutter: 1.25rem; --header-height: 68px; }
+  .header-inner { gap: 0.5rem; }
+  .brand { gap: 0.5rem; }
+  .brand-seal, .program-logo { width: 44px; height: 44px; }
+  .brand-text { font-size: 0.9rem; letter-spacing: 0.03em; }
+  .brand-divider { height: 30px; margin-inline: 0.25rem; }
+  .program-name { display: none; }          /* the logo itself carries the program name on small screens */
+
+  .hero-grid { padding-block: var(--space-4) var(--space-5); gap: var(--space-3); }
+  .hero-lead { font-size: var(--text-base); }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; }
+  .hero-visual { max-width: 340px; margin-top: calc(var(--space-2) * -1); }
+
+  .section { padding-block: var(--space-6); }
+  .pillar summary { grid-template-columns: 2.5rem minmax(0, 1fr) 2.25rem; padding-block: var(--space-2); }
+  .pillar-content { padding-left: calc(2.5rem + var(--space-2) * 2); padding-bottom: var(--space-3); }
+  .career-panel { min-height: 0; padding: var(--space-3); }
+  .career-tab { font-size: 1.25rem; min-height: 48px; padding: 0.9rem 1rem; }
+  .cta-actions .btn { width: 100%; }
+  .footer-brand strong { order: 3; flex-basis: 100%; font-size: var(--text-lg); }
+  .dialog { padding: var(--space-3); }
+  .dialog-actions { flex-direction: column; }
+  .dialog-actions .btn { width: 100%; }
+}
+
+/* Small phones (360 px and below) */
+@media (max-width: 380px) {
+  .brand-text { font-size: 0.8rem; }
+  .brand-seal, .program-logo { width: 40px; height: 40px; }
+  .brand-divider { display: none; }
+}

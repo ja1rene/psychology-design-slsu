@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Psychology Program | Southern Leyte State University</title>
+  <meta name="description" content="Prototype homepage for the Psychology Program at Southern Leyte State University.">
+  <meta name="theme-color" content="#ffffff">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="icon" href="assets/logos/slsu-seal.png" type="image/png">
+
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/brain-hero.webp" as="image" type="image/webp">
+
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three/three.module.js","three/addons/":"./assets/vendor/three/addons/"}}</script>
+  <link rel="stylesheet" href="css/fonts.css?v=14">
+  <link rel="stylesheet" href="css/variables.css?v=14">
+  <link rel="stylesheet" href="css/reset.css?v=14">
+  <link rel="stylesheet" href="css/style.css?v=14">
+  <link rel="stylesheet" href="css/animations.css?v=14">
+  <link rel="stylesheet" href="css/responsive.css?v=14">
+</head>
+
+<!-- Placeholder outlines are off. Add class="draft" to <body> to show every data-placeholder item again. -->
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Southern Leyte State University, home">
+        <img class="brand-seal" src="assets/logos/slsu-seal.png" width="64" height="64" alt="">
+        <span class="brand-text"><span>Southern Leyte</span><span>State University</span></span>
+      </a>
+
+      <span class="brand-divider" aria-hidden="true"></span>
+
+      <div class="program-lockup">
+        <img class="program-logo" src="assets/logos/psychology-logo.png" width="64" height="64" alt="SLSU Department of Psychology logo (draft)">
+        <span class="program-name" data-program-name-lines>Psychology<br>Program</span>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu" data-nav-toggle>
+        <span class="nav-toggle-bars"></span>
+        <span class="sr-only">Toggle menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary" data-nav>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home" data-section="home">Home</a></li>
+          <li><a class="nav-link" href="#program" data-section="program">About the program</a></li>
+          <li><a class="nav-link" href="#curriculum" data-section="curriculum">Curriculum</a></li>
+          <li><a class="nav-link" href="#careers" data-section="careers">Career opportunities</a></li>
+          <!-- Future page: when about.html exists, remove aria-disabled/tabindex and set href="about.html". -->
+          <li><a class="nav-link" href="#" aria-disabled="true" tabindex="-1" title="Coming soon" data-about>About us</a></li>
+          <li class="nav-cta"><button class="btn btn-navy btn-sm" type="button" data-apply>Apply now</button></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title" id="hero-title"><span>Understand the Mind.</span> <em>Discover Human Potential.</em></h1>
+          <p class="hero-lead" data-placeholder>Psychology is the scientific study of mind and behavior. At SLSU, the <span data-program-name>Psychology Program</span> is designed to help students understand people and serve their communities.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#program">Explore the program</a>
+            <button class="btn btn-outline-light" type="button" data-apply>Apply now</button>
+          </div>
+        </div>
+
+        <!-- The Three.js canvas mounts inside #hero-scene. The image is the static fallback: a render of the same brain. -->
+        <div class="hero-visual" id="hero-scene" data-hero-scene>
+          <div class="hero-parallax" data-parallax>
+            <img class="hero-brain" src="assets/images/brain-hero.webp" width="960" height="960" alt="Translucent anatomical human brain with gold neural pathways" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT THE PROGRAM (photo is a placeholder; swap assets/images/about-consultation*.webp for SLSU photographs) -->
+    <section class="section section-light about" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <div class="about-head">
+          <div class="about-copy">
+            <p class="section-label">About the program</p>
+            <h2 id="program-title">Studying how people think, feel, and act</h2>
+            <p class="about-lead" data-placeholder>Psychology asks why people think, feel, learn, and behave as they do. Students learn to ask careful questions, gather evidence, and apply what they find to real problems in daily life.</p>
+            <p data-placeholder>The program is shaped by SLSU's motto of Knowledge, Innovation, and Service, with the aim of supporting wellbeing in schools, workplaces, and communities.</p>
+            <a class="text-link" href="#curriculum">See what students will study</a>
+          </div>
+          <figure class="about-photo">
+            <img src="assets/images/about-consultation.webp" srcset="assets/images/about-consultation-800.webp 800w, assets/images/about-consultation.webp 1600w" sizes="(max-width: 1040px) 100vw, 640px" width="1600" height="900" loading="lazy" decoding="async"
+                 alt="A psychologist in a white blazer listens and takes notes while a client describes a concern during a consultation.">
+            <figcaption>Photo: Vitaly Gariev, Unsplash. Placeholder until SLSU photographs are added.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="focus-list" data-placeholder>
+          <li><h3>Think scientifically</h3><p>Ask careful questions and weigh evidence about mind and behavior.</p></li>
+          <li><h3>Understand people</h3><p>Study how individuals develop, learn, and relate to one another.</p></li>
+          <li><h3>Serve communities</h3><p>Apply what is learned to wellbeing in everyday settings.</p></li>
+        </ul>
+        <span class="draft-note">Placeholder text. Replace with the approved program overview. No facilities, internships, or exam results are claimed here.</span>
+
+        <aside class="motto-plate" aria-label="University motto">
+          <p class="motto">Knowledge. Innovation. Service.</p>
+          <p class="motto-sub">The SLSU motto</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CURRICULUM -->
+    <section class="section section-mist" id="curriculum" aria-labelledby="curriculum-title">
+      <div class="container curriculum-grid">
+        <div class="curriculum-intro">
+          <p class="section-label">Curriculum</p>
+          <h2 id="curriculum-title">What students will study</h2>
+          <p class="section-heading-sub" data-placeholder>Four learning areas move from understanding the discipline to applying it in service of others.</p>
+          <p class="curriculum-status">Official subject list: to be confirmed.</p>
+          <span class="draft-note">Learning areas are described in general terms. No course names, codes, or semester arrangements are shown until the official curriculum is supplied.</span>
+        </div>
+
+        <div class="pillars">
+          <details class="pillar" name="pillars" open>
+            <summary><span class="pillar-title">Foundations of psychology</span></summary>
+            <div class="pillar-content">
+              <p class="pillar-body" data-placeholder>How the discipline developed, its major perspectives, and the shared vocabulary used across every other area.</p>
+              <p class="pillar-todo">Subjects: to be confirmed</p>
+            </div>
+          </details>
+          <details class="pillar" name="pillars">
+            <summary><span class="pillar-title">Research and methods</span></summary>
+            <div class="pillar-content">
+              <p class="pillar-body" data-placeholder>How psychologists ask questions, collect evidence, and interpret data, building the skills to plan and report a study.</p>
+              <p class="pillar-todo">Subjects: to be confirmed</p>
+            </div>
+          </details>
+          <details class="pillar" name="pillars">
+            <summary><span class="pillar-title">Human development and behavior</span></summary>
+            <div class="pillar-content">
+              <p class="pillar-body" data-placeholder>How people change across the lifespan, and how family, culture, and community shape behavior and wellbeing.</p>
+              <p class="pillar-todo">Subjects: to be confirmed</p>
+            </div>
+          </details>
+          <details class="pillar" name="pillars">
+            <summary><span class="pillar-title">Applied psychology</span></summary>
+            <div class="pillar-content">
+              <p class="pillar-body" data-placeholder>Putting psychological knowledge to work in schools, workplaces, and community settings, with attention to ethics and care.</p>
+              <p class="pillar-todo">Subjects: to be confirmed</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREERS -->
+    <section class="section section-dark" id="careers" aria-labelledby="careers-title">
+      <div class="container">
+        <div class="careers-head">
+          <p class="section-label">Career opportunities</p>
+          <h2 id="careers-title">Where psychology can lead</h2>
+          <p class="section-heading-sub" data-placeholder>Choose a pathway to see how the field connects to work and further study.</p>
+        </div>
+        <div class="careers-body">
+          <div class="career-stage">
+            <div class="career-panel" role="tabpanel" id="panel-clinical" aria-labelledby="tab-clinical" data-placeholder>
+              <svg class="career-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><path d="M8 11h24a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H19l-7 6v-6H8a3 3 0 0 1-3-3V14a3 3 0 0 1 3-3Z"/><path d="M38 19h2a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3v5l-6-5h-7a3 3 0 0 1-3-3v-1"/><path d="M14 20h14M14 25h8"/></svg>
+              <h3>Clinical and counseling</h3>
+              <p>Psychology can be a foundation for work that supports people through emotional and behavioral difficulties, such as guidance support or mental health program assistance, or for graduate training in counseling and clinical practice. Practicing independently requires further study and licensure.</p>
+            </div>
+            <div class="career-panel" role="tabpanel" id="panel-io" aria-labelledby="tab-io" hidden data-placeholder>
+              <svg class="career-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><circle cx="24" cy="10" r="5"/><circle cx="10" cy="36" r="5"/><circle cx="38" cy="36" r="5"/><path d="M24 15v8M24 23H10v8M24 23h14v8"/></svg>
+              <h3>Industrial and organizational</h3>
+              <p>Psychology also applies to the workplace. It can lead toward human resources, training and development, or employee wellbeing programs, helping organizations hire, teach, and support their people well.</p>
+            </div>
+            <div class="career-panel" role="tabpanel" id="panel-research" aria-labelledby="tab-research" hidden data-placeholder>
+              <svg class="career-icon" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><path d="M6 11c6-2 12-2 18 2v26c-6-4-12-4-18-2V11ZM42 11c-6-2-12-2-18 2v26c6-4 12-4 18-2V11Z"/><path d="M12 18c3-.8 6-.6 8 .6M12 25c3-.8 6-.6 8 .6M28 18.6c2-1.2 5-1.4 8-.6M28 25.6c2-1.2 5-1.4 8-.6"/></svg>
+              <h3>Research and education</h3>
+              <p>Graduates may pursue research or teaching assistance, help evaluate programs in schools and communities, or continue to graduate study in psychology and related fields.</p>
+            </div>
+            <p class="careers-note">Career pathways are illustrative. They are not a guarantee of employment or professional licensure.</p>
+            <span class="draft-note">Sample pathways. Replace with reviewed career information. No employment statistics or partnerships are claimed.</span>
+          </div>
+          <div class="career-tabs" role="tablist" aria-label="Career pathways" aria-orientation="vertical" data-tabs>
+            <button class="career-tab" role="tab" id="tab-clinical" aria-controls="panel-clinical" aria-selected="true"><span class="tab-label">Clinical and counseling</span></button>
+            <button class="career-tab" role="tab" id="tab-io" aria-controls="panel-io" aria-selected="false" tabindex="-1"><span class="tab-label">Industrial and organizational</span></button>
+            <button class="career-tab" role="tab" id="tab-research" aria-controls="panel-research" aria-selected="false" tabindex="-1"><span class="tab-label">Research and education</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section cta-section" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <h2 id="cta-title">Your journey into understanding human behavior begins here.</h2>
+          <div class="cta-actions">
+            <button class="btn btn-navy" type="button" data-apply>Apply now</button>
+            <a class="btn btn-outline-navy" href="#curriculum">View the curriculum</a>
+          </div>
+          <p class="cta-note" data-placeholder>Application details will be announced by the university.</p>
+        </div>
+        <img class="cta-logo" src="assets/logos/psychology-logo.png" alt="" width="260" height="260" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/logos/slsu-seal.png" alt="" width="80" height="80" loading="lazy">
+            <img class="footer-program-logo" src="assets/logos/psychology-logo.png" alt="SLSU Department of Psychology logo (draft)" width="80" height="80" loading="lazy">
+            <strong>Southern Leyte<br>State University</strong>
+          </div>
+          <p class="footer-program"><span data-program-name>Psychology Program</span>. Knowledge. Innovation. Service.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#program">About the program</a></li>
+            <li><a href="#curriculum">Curriculum</a></li>
+            <li><a href="#careers">Career opportunities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Contact</h2>
+          <div class="footer-contact" data-placeholder>
+            <span>Main Campus, San Roque, Sogod, Southern Leyte</span>
+            <span>southernleytestateu.edu.ph</span>
+          </div>
+        </div>
+      </div>
+      <p class="footer-credit">3D brain: <a href="https://sketchfab.com/3d-models/brain-point-cloud-c427ea0aee214141a78eba37bf9b76bb" target="_blank" rel="noopener">"Brain Point Cloud"</a> by <a href="https://sketchfab.com/terrielsimmons" target="_blank" rel="noopener">Terrie</a>, licensed under <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Points reduced and restyled for this site.</p>
+      <p class="footer-bottom" data-placeholder>© <span data-year>2026</span> Southern Leyte State University. Academic prototype.</p>
+    </div>
+  </footer>
+
+  <dialog class="dialog" id="apply-dialog" aria-labelledby="apply-title">
+    <h2 id="apply-title">Applications are not open yet</h2>
+    <p>This is a prototype, so there is no application form. When an official link is available, this button will take you there.</p>
+    <div class="dialog-actions">
+      <button class="btn btn-navy" type="button" data-close-dialog>Close</button>
+      <a class="btn btn-outline-navy" href="#program" data-close-dialog>Learn more</a>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/main.js?v=14"></script>
+</body>
+</html>

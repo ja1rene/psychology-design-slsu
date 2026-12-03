@@ -1,0 +1,31 @@
+/* One orchestrated moment: the hero entrance. Everything else only moves
+   in response to the visitor (hover, focus, expand, tab change). */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes settle {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-copy > * { animation: rise var(--duration-slow) var(--ease-out) both; }
+.hero-copy > :nth-child(1) { animation-delay: 60ms; }
+.hero-copy > :nth-child(2) { animation-delay: 200ms; }
+.hero-copy > :nth-child(3) { animation-delay: 340ms; }
+.hero-visual { animation: fade 1.6s var(--ease-out) 200ms both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy > *, .hero-visual, .career-panel, .pillar[open] .pillar-content, .dialog[open] { animation: none; }
+  .pillar::details-content { transition: none; }
+  .btn:active { transform: none; }
+  html { scroll-behavior: auto; }
+}

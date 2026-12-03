@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Design tokens. Change a value here and it updates the whole site.
+   These are proposed design tokens, not verified official SLSU brand specs.
+   The seal itself is never recolored; the palette is chosen to sit beside it.
+   ========================================================================== */
+:root {
+  /* Color */
+  --color-navy-deep: #051429;      /* footer and deepest ground */
+  --color-navy: #071b38;           /* primary navy: hero, headings on light */
+  --color-blue: #244d78;           /* academic blue */
+  --color-sky: #6ca5d9;            /* sampled from the SLSU seal */
+  --color-mist: #dce8f0;
+  --color-paper: #f7f8fa;
+  --color-white: #ffffff;
+  --color-charcoal: #253244;
+  --color-gold: #d8b15a;           /* accent: CTAs, rules, active states */
+  --color-gold-strong: #b98a2c;    /* gold that stays readable on light grounds */
+  --color-line-light: rgba(7, 27, 56, 0.14);
+  --color-line-dark: rgba(220, 232, 240, 0.2);
+  --color-text-on-dark: #e8eef5;
+  --color-text-muted-on-dark: #b3c2d4;
+  --color-text-muted: #4a586b;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-h3: clamp(1.5rem, 2.1vw, 1.875rem);
+  --text-h2: clamp(2.375rem, 3.9vw, 3.5rem);
+  --text-h1: clamp(2.75rem, 5vw, 4.5rem);
+
+  --leading-tight: 1.02;
+  --leading-heading: 1.1;
+  --leading-body: 1.65;
+
+  /* Spacing (8px scale) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-7: 6rem;
+  --space-8: 8rem;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: 2.5rem;
+  --header-height: 92px;
+
+  /* Shape and depth */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+  --shadow-header: 0 1px 0 rgba(7, 27, 56, 0.08), 0 10px 28px rgba(7, 27, 56, 0.08);
+  --shadow-dialog: 0 24px 60px rgba(5, 20, 41, 0.35);
+
+  /* Motion */
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 900ms;
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  interpolate-size: allow-keywords;   /* lets the curriculum panels animate to their natural height */
+}
